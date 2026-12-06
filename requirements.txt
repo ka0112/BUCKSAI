@@ -1,0 +1,11 @@
+requests
+python-dotenv
+duckduckgo-search
+Pillow
+edge-tts
+huggingface_hub
+curl_cffi
+python-telegram-bot[webhooks]
+libsql-experimental
+openai
+gradio_client
