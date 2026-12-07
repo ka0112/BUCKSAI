@@ -6,6 +6,6 @@ edge-tts
 huggingface_hub
 curl_cffi
 python-telegram-bot[webhooks]
-libsql-experimental
+libsql
 openai
 gradio_client
