@@ -10,6 +10,7 @@ Uses web search (DuckDuckGo primary, Tavily fallback) and RSS feeds.
 
 import asyncio
 import hashlib
+import json
 import logging
 import os
 import time
@@ -252,7 +253,6 @@ def _evaluate_and_draft(items: list[dict]) -> list[dict]:
             content = result.get("content", "")
 
             # Parse JSON from response
-            import json
             # Try to find JSON array in response
             start = content.find("[")
             end = content.rfind("]") + 1
